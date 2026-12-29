@@ -26,7 +26,7 @@ Early development — v0.1 First Contact.
 
 ## Testing
 
-The project uses Swift Testing for unit tests and XCTest for UI tests.
+The project uses Swift Testing for unit tests and XCUIAutomation with Swift Testing for UI tests.
 
 Run tests using Command + U in Xcode.
 
